@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: Full five-sector cooperative win (all three modes)
+ok 1 - Full five-sector cooperative win (all three modes)
+  ---
+  duration_ms: 11.817759
+  type: 'test'
+  ...
+# Subtest: Random generators are solvable and pressure has a unique answer
+ok 2 - Random generators are solvable and pressure has a unique answer
+  ---
+  duration_ms: 115.309838
+  type: 'test'
+  ...
+# Subtest: Snapshot secrets only go to their owner, including final split key
+ok 3 - Snapshot secrets only go to their owner, including final split key
+  ---
+  duration_ms: 2.785966
+  type: 'test'
+  ...
+# Subtest: No progress-oracle for Signal; need partner to confirm and cannot self-confirm
+ok 4 - No progress-oracle for Signal; need partner to confirm and cannot self-confirm
+  ---
+  duration_ms: 0.946075
+  type: 'test'
+  ...
+# Subtest: Confirmation expires after 15 seconds; rejecting costs no time
+ok 5 - Confirmation expires after 15 seconds; rejecting costs no time
+  ---
+  duration_ms: 0.700315
+  type: 'test'
+  ...
+# Subtest: Wrong answer: 12-second penalty and doubling lockout; Recruit has 5s base
+ok 6 - Wrong answer: 12-second penalty and doubling lockout; Recruit has 5s base
+  ---
+  duration_ms: 1.171585
+  type: 'test'
+  ...
+# Subtest: Maze pilot cannot see hazard/facing, map owner cannot pilot; dry-run stays private during lockout
+ok 7 - Maze pilot cannot see hazard/facing, map owner cannot pilot; dry-run stays private during lockout
+  ---
+  duration_ms: 1.302432
+  type: 'test'
+  ...
+# Subtest: Disconnect freezes shared clock, pending confirmation and lockout durations
+ok 8 - Disconnect freezes shared clock, pending confirmation and lockout durations
+  ---
+  duration_ms: 0.442576
+  type: 'test'
+  ...
+# Subtest: Black Vault readback costs 5 seconds without strike, hides final fragments after 25s
+ok 9 - Black Vault readback costs 5 seconds without strike, hides final fragments after 25s
+  ---
+  duration_ms: 1.044403
+  type: 'test'
+  ...
+# Subtest: Restart resets attempts, secrets, pending drafts, chat and readiness
+ok 10 - Restart resets attempts, secrets, pending drafts, chat and readiness
+  ---
+  duration_ms: 1.583175
+  type: 'test'
+  ...
+# Subtest: Two real WebSocket clients: room create/join, chat, callout, ready and stage synchronization
+ok 11 - Two real WebSocket clients: room create/join, chat, callout, ready and stage synchronization
+  ---
+  duration_ms: 58.370935
+  type: 'test'
+  ...
+# Subtest: Chat rate limit, room isolation, history and resume token
+ok 12 - Chat rate limit, room isolation, history and resume token
+  ---
+  duration_ms: 14.762414
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 221.514326

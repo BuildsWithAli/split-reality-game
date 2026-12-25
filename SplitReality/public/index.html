@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e18">
+  <meta name="description" content="SplitReality — a cooperative two-player escape room, playable locally in two browser windows or on two devices.">
+  <title>SplitReality — The Signal Vault</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/app.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient-orb ambient-one" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-two" aria-hidden="true"></div>
+  <main id="app" class="app-shell" aria-label="SplitReality game"> 
+    <div class="startup-screen"><div class="spinner" aria-hidden="true"></div><p>Establishing secure signal...</p></div>
+  </main>
+  <div id="toasts" class="toast-area" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+</body>
+</html>
